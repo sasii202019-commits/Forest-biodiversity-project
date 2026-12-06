@@ -1,26 +1,34 @@
 Présentation des résultats de l'étude sur les espèces végétales forestières, leur classification botanique et leurs rôles écologiques.
-Methodology
+Results and Discussion
 
-1. Literature Review
+1. Studied Plant Species
 
-Collecting scientific information from botanical databases and scientific publications.
+Three forest plant species are included in this project:
 
-2. Field Observation
+- Cedrus atlantica
+- Quercus ilex
+- Pinus halepensis
 
-Observing plant species in their natural forest habitats.
+2. Botanical Classification
 
-3. Species Identification
+The studied species belong to two botanical families:
 
-Identifying plants using their morphological characteristics.
+- Pinaceae: Cedrus atlantica and Pinus halepensis.
+- Fagaceae: Quercus ilex.
 
-4. Botanical Classification
+3. Ecological Importance
 
-Classifying species according to their botanical families and taxonomic groups.
+The species contribute to forest ecosystem functions through:
 
-5. Data Organization
+- Soil protection and stabilization.
+- Conservation of plant and animal biodiversity.
+- Providing natural habitats for wildlife.
+- Maintaining ecological balance.
 
-Organizing collected information in digital tables using CSV files.
+4. Discussion
 
-6. Ecological Analysis
+The collected data highlight the ecological importance of forest plant species and the diversity of botanical families represented in the database.
 
-Studying the ecological roles and environmental importance of each species.
+5. Conclusion
+
+This preliminary database provides basic information about three forest tree species and their botanical and ecological characteristics.
