@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forest Biodiversity Project</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f7f0;
+  color: #263b2b;
+}
+header {
+  background: #214d35;
+  color: white;
+  text-align: center;
+  padding: 45px 15px;
+}
+header h1 { font-size: 30px; }
+header p { font-size: 16px; }
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 25px;
+}
+h2 { color: #286344; }
+.plants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px #0001;
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card div { padding: 16px; }
+.card h3 { color: #286344; }
+section {
+  background: white;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 12px;
+}
+footer {
+  background: #214d35;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌿 Forest Biodiversity Project</h1>
+<p>Étude de la biodiversité végétale forestière</p>
+</header>
+
+<main>
+<section>
+<h2>Introduction</h2>
+<p>
+Ce projet présente trois espèces végétales forestières,
+leur classification botanique et leur importance écologique.
+</p>
+</section>
+
+<section>
+<h2>Plant Species</h2>
+<div class="plants">
+
+<div class="card">
+<img src="images/cedrus.jpg" alt="Cedrus atlantica">
+<div>
+<h3>Cedrus atlantica</h3>
+<p>Famille : Pinaceae</p>
+<p>Type : Arbre</p>
+<p>Habitat : Forêts montagneuses</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/quercus.jpg" alt="Quercus ilex">
+<div>
+<h3>Quercus ilex</h3>
+<p>Famille : Fagaceae</p>
+<p>Type : Arbre</p>
+<p>Habitat : Forêts méditerranéennes</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/pinus.jpg" alt="Pinus halepensis">
+<div>
+<h3>Pinus halepensis</h3>
+<p>Famille : Pinaceae</p>
+<p>Type : Arbre</p>
+<p>Habitat : Régions méditerranéennes</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Importance écologique</h2>
+<ul>
+<li>Protection et stabilisation des sols.</li>
+<li>Conservation de la biodiversité.</li>
+<li>Protection des habitats naturels.</li>
+<li>Maintien de l'équilibre écologique.</li>
+</ul>
+</section>
+
+<section>
+<h2>Objectifs du projet</h2>
+<p>
+Identifier les espèces végétales, étudier leur classification
+et comprendre leurs rôles dans les écosystèmes forestiers.
+</p>
+</section>
+</main>
+
+<footer>
+<p>Forest Biodiversity Project | 2026</p>
+<p>Sciences de la Nature et de la Vie 🌱</p>
+</footer>
+
+</body>
+</html>
